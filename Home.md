@@ -26,7 +26,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Game of Life](GameofLife) (Zellulärer Automat)
   - Conway’s Game of Life mit interaktiver Zellsteuerung.
   - Farben pulsieren je nach Generation, Space-Taste pausiert die Simulation.
-- Boids / Schwarmverhalten
+- [Boids / Schwarmverhalten](BoidsSchwarmverhalten)
   - Schwarmintelligenz: Separation, Alignment, Cohesion.
   - Maus zieht oder stößt Boids ab; Q/W & A/S passen Geschwindigkeit und Wendekraft an.
 - Diffusions-Limited Aggregation (DLA)
