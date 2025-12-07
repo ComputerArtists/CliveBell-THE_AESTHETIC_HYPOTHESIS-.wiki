@@ -19,7 +19,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - Steuerung: Maus bewegt Elemente, Tastatur verändert Intensität und Puls.
 
 ### 2. Futuristische Simulationen
-- Futuristisches Netz: Dynamisches, leuchtendes Netz, das Bewegungen von Knotenpunkten und Verbindungen simuliert.
+- [Futuristisches Netz](FuturistischesNetz): Dynamisches, leuchtendes Netz, das Bewegungen von Knotenpunkten und Verbindungen simuliert.
 - Cyberpunk-Stadt: Neonfarbene, geometrische Architektur mit pulsierenden Lichtern und futuristischem Flair.
 
 ### 3. Selbstorganisierte Systeme
