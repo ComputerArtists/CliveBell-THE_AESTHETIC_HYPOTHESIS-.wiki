@@ -36,6 +36,16 @@ Das Symbol des Herzens:
 
 Symbolismus in der Kunst:
 
-[Max Delbrück Gymnasium](https://max-delbrueck-gymnasium.de/wp-content/uploads/2022/01/Impressionismus_Symbolismus_Poster-Kopie.pdf)https://max-delbrueck-gymnasium.de  ›  wp-content  ›  uploads  ›  2022  ›  01  ›  Impressionismus_Symbolismus_Poster-Kopie.pdf)
+[Symbolismus Impressionismus - Max Delbrück Gymnasium](https://max-delbrueck-gymnasium.de/wp-content/uploads/2022/01/Impressionismus_Symbolismus_Poster-Kopie.pdf)
+
+[SYMBOLIK IN DER KUNST CEZANNES Lorenz Dittmann](http://archiv.ub.uni-heidelberg.de/artdok/5275/1/Dittmann_Symbolik_in_der_Kunst_Cezannes_2002.pdf)
+
+[Symbole in der Kunst](http://www.eskala.de/kirchentraum/symbole_kunstlexikon.pdf)
 
 Symbolische Systeme:
+
+[Symbolische Systeme - Velbrück Wissenschaft](https://www.velbrueck.de/out/media/978-3-938808-01-6(1).pdf)
+
+[Symbolische Erkenntnis bei Leibniz](https://www.geisteswissenschaften.fu-berlin.de/we01/institut/mitarbeiter/emeriti-und-profs-im-ruhestand/kraemer/PDFs/Aufsaetze/Symbolische-Erkenntnis-bei-Leibniz-1992-_18_.pdf)
+
+[eine Soziologie der symbolischen Formung](https://www.ssoar.info/ssoar/bitstream/document/39104/1/39104_1.pdf)
