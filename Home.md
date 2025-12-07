@@ -20,7 +20,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 
 ### 2. Futuristische Simulationen
 - [Futuristisches Netz](FuturistischesNetz): Dynamisches, leuchtendes Netz, das Bewegungen von Knotenpunkten und Verbindungen simuliert.
-- Cyberpunk-Stadt: Neonfarbene, geometrische Architektur mit pulsierenden Lichtern und futuristischem Flair.
+- [Cyberpunk-Stadt:](Cyberpunk-Stadt) Neonfarbene, geometrische Architektur mit pulsierenden Lichtern und futuristischem Flair.
 
 ### 3. Selbstorganisierte Systeme
 - Game of Life (Zellulärer Automat)
