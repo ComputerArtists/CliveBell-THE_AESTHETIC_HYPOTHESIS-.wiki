@@ -29,7 +29,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Boids / Schwarmverhalten](BoidsSchwarmverhalten)
   - Schwarmintelligenz: Separation, Alignment, Cohesion.
   - Maus zieht oder stößt Boids ab; Q/W & A/S passen Geschwindigkeit und Wendekraft an.
-- Diffusions-Limited Aggregation (DLA)
+- [Diffusions-Limited Aggregation (DLA)](Diffusions-Limited-Aggregation(DLA))
   - Fraktale Strukturen durch zufällige Partikelbewegung und Aggregation.
   - Farbmodulation nach Distanz zum Zentrum; W/S passen Partikelgeschwindigkeit an.
 - Predator-Prey / Lotka-Volterra
