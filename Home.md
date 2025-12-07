@@ -15,7 +15,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 
 ### 1. Emotionale Visualisierung
 - [Pulsierende Kreise](PulsierendeKreise): Darstellung von Stimmungen über Größe, Farbe und Bewegung der Kreise.
-- Herz / Spiegel der Stimmung: Interaktive Herzform, die Farb- und Bewegungsmuster basierend auf simulierten Emotionen anpasst.
+- [Herz / Spiegel der Stimmung](HerzSpiegelderStimmung): Interaktive Herzform, die Farb- und Bewegungsmuster basierend auf simulierten Emotionen anpasst.
 - Steuerung: Maus bewegt Elemente, Tastatur verändert Intensität und Puls.
 
 ### 2. Futuristische Simulationen
