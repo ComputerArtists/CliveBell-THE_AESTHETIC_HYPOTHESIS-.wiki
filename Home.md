@@ -1,6 +1,6 @@
-README: Emotionen & Futurismus Processing Scripts
+# README: Emotionen & Futurismus Processing Scripts
 
-Übersicht
+## Übersicht
 
 Dieses Repository enthält eine Sammlung interaktiver Processing-Skripte, die zwei zentrale Themen explorieren:
 
@@ -11,18 +11,18 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 
 ---
 
-Skripte
+## Skripte
 
-1. Emotionale Visualisierung
+### 1. Emotionale Visualisierung
 - Pulsierende Kreise: Darstellung von Stimmungen über Größe, Farbe und Bewegung der Kreise.
 - Herz / Spiegel der Stimmung: Interaktive Herzform, die Farb- und Bewegungsmuster basierend auf simulierten Emotionen anpasst.
 - Steuerung: Maus bewegt Elemente, Tastatur verändert Intensität und Puls.
 
-2. Futuristische Simulationen
+### 2. Futuristische Simulationen
 - Futuristisches Netz: Dynamisches, leuchtendes Netz, das Bewegungen von Knotenpunkten und Verbindungen simuliert.
 - Cyberpunk-Stadt: Neonfarbene, geometrische Architektur mit pulsierenden Lichtern und futuristischem Flair.
 
-3. Selbstorganisierte Systeme
+### 3. Selbstorganisierte Systeme
 - Game of Life (Zellulärer Automat)
   - Conway’s Game of Life mit interaktiver Zellsteuerung.
   - Farben pulsieren je nach Generation, Space-Taste pausiert die Simulation.
@@ -45,7 +45,7 @@ Skripte
 
 ---
 
-Installation & Nutzung
+## Installation & Nutzung
 
 1. Processing IDE installieren: https://processing.org/download
 2. Repository klonen oder Skripte herunterladen.
@@ -57,7 +57,7 @@ Installation & Nutzung
 
 ---
 
-Steuerung (Beispiele)
+## Steuerung (Beispiele)
 
 Skript                | Steuerung
 ----------------------|-------------------------------
@@ -70,7 +70,7 @@ L-System              | Iterationen, Winkel, Strichstärke, Farben variabel im C
 
 ---
 
-Ziel & Philosophie
+## Ziel & Philosophie
 
 Diese Skripte sind mehr als einfache Animationen. Sie dienen dazu:
 - Gefühle sichtbar zu machen
