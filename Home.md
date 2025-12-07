@@ -23,7 +23,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Cyberpunk-Stadt:](Cyberpunk-Stadt) Neonfarbene, geometrische Architektur mit pulsierenden Lichtern und futuristischem Flair.
 
 ### 3. Selbstorganisierte Systeme
-- Game of Life (Zellulärer Automat)
+- [Game of Life](GameofLife) (Zellulärer Automat)
   - Conway’s Game of Life mit interaktiver Zellsteuerung.
   - Farben pulsieren je nach Generation, Space-Taste pausiert die Simulation.
 - Boids / Schwarmverhalten
