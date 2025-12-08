@@ -38,7 +38,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Reaction-Diffusion / Turing Patterns](Reaction-Diffusion/TuringPatterns)
   - Gray-Scott Modell erzeugt biologisch inspirierte Muster (Streifen, Punkte, Wirbel).
   - Maus lokal verändert die Substanzkonzentration.
-- Lindenmayer-System (L-System)
+- [Lindenmayer-System (L-System)](Lindenmayer-System(L-System))
   - Rekursive Baum-/Pflanzenstrukturen.
   - Zufällige Winkel, Längen und Farben erzeugen lebendige, natürliche Formen.
   - Optionen für Strichstärke, Iterationen und dynamische Variation.
