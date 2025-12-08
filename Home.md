@@ -32,7 +32,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Diffusions-Limited Aggregation (DLA)](Diffusions-Limited-Aggregation(DLA))
   - Fraktale Strukturen durch zufällige Partikelbewegung und Aggregation.
   - Farbmodulation nach Distanz zum Zentrum; W/S passen Partikelgeschwindigkeit an.
-- Predator-Prey / Lotka-Volterra
+- [Predator-Prey / Lotka-Volterra](Predator-PreyLotka-Volterra)
   - Simulation von Räuber- und Beutepopulationen.
   - Dynamische Populationszyklen sichtbar; C-Taste setzt die Simulation zurück.
 - Reaction-Diffusion / Turing Patterns
