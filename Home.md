@@ -35,7 +35,7 @@ Alle Skripte kombinieren ästhetische Visualisierung, interaktive Steuerung und 
 - [Predator-Prey / Lotka-Volterra](Predator-PreyLotka-Volterra)
   - Simulation von Räuber- und Beutepopulationen.
   - Dynamische Populationszyklen sichtbar; C-Taste setzt die Simulation zurück.
-- Reaction-Diffusion / Turing Patterns
+- [Reaction-Diffusion / Turing Patterns](Reaction-Diffusion/TuringPatterns)
   - Gray-Scott Modell erzeugt biologisch inspirierte Muster (Streifen, Punkte, Wirbel).
   - Maus lokal verändert die Substanzkonzentration.
 - Lindenmayer-System (L-System)
